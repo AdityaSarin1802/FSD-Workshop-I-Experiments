@@ -1,0 +1,13 @@
+{
+  "name": "experiment-01-event-loop",
+  "version": "1.0.0",
+  "description": "AIM: Create a custom EventEmitter that triggers “greet” or “exit”, simulate DOM-like event handling in Node.js using the events module, and visualize the event loop using setTimeout(), setImmediate(), and process.nextTick().",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
