@@ -1,16 +1,27 @@
-AIM:
-Perform create, read, update and delete operations on files using the Node.js fs module.
+# Experiment 02: File Handling Using the Node.js fs Module
 
-ALGORITHM:
-1. Execute the program and verify the messages and file state.
-2. Place file operations inside try/catch so that errors are handled.
-3. Use unlink() to delete the file.
-4. Read the file again and display the updated contents.
-5. Use appendFile() to add new text to the existing file.
-6. Use readFile() to read the file contents and display them.
-7. Use writeFile() to create the file and write initial text into it.
-8. Declare a file name, for example notes.txt.
-9. Start the program and import the promise-based file-system functions.
+## Aim
+Perform create, read, update, and delete (CRUD) operations on files using the promise-based Node.js `fs` module with `try/catch` error handling.
 
-RESULT:
-The terminal displays “File created”, the original content, the updated content, and “File deleted”. The file is created and removed during the program run. To inspect it manually, temporarily comment out the unlink() statement.
+## Steps to Run
+```bash
+cd Experiment-02-File-Handling
+node file-crud.js
+```
+
+## Result
+Observed output from running `node file-crud.js` (Node.js `v26.3.0`):
+
+```text
+File created.
+Original content:
+FSD Workshop-I
+Updated content:
+FSD Workshop-I
+Learning Node.js file system module.
+File deleted.
+```
+
+The script created `notes.txt`, read its original content, appended a second line, read the updated content, and deleted the file with no errors.
+
+Screenshot saved to `output/Experiment-02.png`.
